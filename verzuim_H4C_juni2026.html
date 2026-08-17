@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<title>Verzuimoverzicht H4C – Juni 2026</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f1f5f9;color:#1e293b;font-size:13px}
+header{background:linear-gradient(135deg,#1e40af,#2563eb);color:white;padding:14px 20px;display:flex;align-items:center;justify-content:space-between}
+header h1{font-size:1.1rem;font-weight:700}
+header p{opacity:.75;font-size:.75rem;margin-top:2px}
+.main{max-width:1300px;margin:0 auto;padding:16px}
+/* Tabs */
+.tabs{display:flex;gap:2px;flex-wrap:wrap;border-bottom:2px solid #cbd5e1;margin-bottom:14px}
+.tab{padding:7px 16px;border:none;background:transparent;cursor:pointer;font-size:.8rem;color:#64748b;border-radius:5px 5px 0 0;border-bottom:2px solid transparent;margin-bottom:-2px;font-family:inherit;transition:all .12s}
+.tab:hover{background:#e2e8f0;color:#1e293b}
+.tab.active{color:#1d4ed8;border-bottom-color:#1d4ed8;font-weight:700;background:#dbeafe}
+.tc{display:none}.tc.active{display:block}
+.ws{font-size:.75rem;color:#64748b;margin-bottom:10px;padding:5px 10px;background:#e2e8f0;border-radius:5px;display:inline-block}
+/* Cards grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:10px}
+.card{background:white;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.08);overflow:hidden;border:1px solid #e2e8f0}
+.card-hd{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:#f8fafc;border-bottom:1px solid #e2e8f0}
+.sname{font-weight:700;font-size:.88rem;color:#1e293b}
+.stotal{font-weight:800;font-size:.88rem;color:#64748b;background:#e2e8f0;padding:1px 7px;border-radius:10px}
+.card-counts{padding:5px 12px 4px;display:flex;gap:4px;flex-wrap:wrap;border-bottom:1px solid #f1f5f9}
+/* Day rows */
+.day-row{display:flex;align-items:flex-start;gap:6px;padding:5px 12px;border-bottom:1px solid #f8fafc}
+.day-row:last-child{border-bottom:none}
+.daylabel{min-width:72px;font-size:.75rem;color:#64748b;font-weight:600;padding-top:3px;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.chip{display:inline-flex;align-items:center;gap:3px;padding:2px 7px;border-radius:12px;font-size:.72rem;cursor:default;white-space:nowrap}
+.chip strong{font-weight:800;font-size:.7rem}
+.cl{opacity:.85;font-size:.68rem}
+/* Legend */
+.leg{margin-top:14px;display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.leg-label{font-size:.72rem;color:#64748b;font-weight:600}
+.li{display:inline-block;padding:2px 8px;border-radius:9px;font-size:.7rem;font-weight:800}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+@media print{.tabs{display:none}.tc{display:block!important}.grid{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>📋 Verzuimoverzicht H4C</h1><p>Juni 2026 · Mentoroverzicht · di 23 jun 2026</p></div>
+  <div style="font-size:.75rem;opacity:.75;text-align:right">Hover op blokje<br>voor vakinfo</div>
+</header>
+<div class="main">
+  <div class="tabs"><button class="tab" onclick="sw('2026-06-01')" id="b2026-06-01">1–5 jun</button><button class="tab" onclick="sw('2026-06-08')" id="b2026-06-08">8–12 jun</button><button class="tab" onclick="sw('2026-06-15')" id="b2026-06-15">15–19 jun</button><button class="tab active" onclick="sw('2026-06-22')" id="b2026-06-22">22–26 jun</button></div>
+  <div class="tc" id="t2026-06-01">
+    <div class="ws">13 leerling(en) · 95 registraties</div>
+    <div class="grid"><div class="card">
+    <div class="card-hd">
+      <span class="sname">Stijn Barkema</span>
+      <span class="stotal">16×</span>
+    </div>
+    <div class="card-counts"><span style="background:#fde68a;color:#92400e;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">SP×10</span> <span style="background:#e9d5ff;color:#6b21a8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">TA×6</span></div>
+    <div class="day-row"><span class="daylabel">vr 5 jun</span><span class="chips"><span class="chip" style="background:#fde68a;color:#92400e" title="2e uur"><strong>SP</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="3e uur"><strong>SP</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="5e uur"><strong>SP</strong> <span class="cl">5eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="6e uur"><strong>SP</strong> <span class="cl">6eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="7e uur"><strong>SP</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="14:45"><strong>TA</strong> <span class="cl">14:45</span></span></span></div><div class="day-row"><span class="daylabel">do 4 jun</span><span class="chips"><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="1e uur"><strong>TA</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="2e uur"><strong>TA</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="4e uur"><strong>SP</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="5e uur"><strong>SP</strong> <span class="cl">5eu</span></span></span></div><div class="day-row"><span class="daylabel">di 2 jun</span><span class="chips"><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="3e uur"><strong>TA</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="4e uur"><strong>TA</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="7e uur"><strong>SP</strong> <span class="cl">7eu</span></span></span></div><div class="day-row"><span class="daylabel">ma 1 jun</span><span class="chips"><span class="chip" style="background:#fde68a;color:#92400e" title="1e uur"><strong>SP</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="2e uur"><strong>SP</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="5e uur"><strong>TA</strong> <span class="cl">5eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Zoë-Li de Bos</span>
+      <span class="stotal">13×</span>
+    </div>
+    <div class="card-counts"><span style="background:#bfdbfe;color:#1d4ed8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">ZI×13</span></div>
+    <div class="day-row"><span class="daylabel">vr 5 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="2e uur"><strong>ZI</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="3e uur"><strong>ZI</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="5e uur"><strong>ZI</strong> <span class="cl">5eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="6e uur"><strong>ZI</strong> <span class="cl">6eu</span></span></span></div><div class="day-row"><span class="daylabel">do 4 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="1e uur"><strong>ZI</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="2e uur"><strong>ZI</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="4e uur"><strong>ZI</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="5e uur"><strong>ZI</strong> <span class="cl">5eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="6e uur"><strong>ZI</strong> <span class="cl">6eu</span></span></span></div><div class="day-row"><span class="daylabel">di 2 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="3e uur"><strong>ZI</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="4e uur"><strong>ZI</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="6e uur"><strong>ZI</strong> <span class="cl">6eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="15:30"><strong>ZI</strong> <span class="cl">15:30</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Floris Gieben</span>
+      <span class="stotal">13×</span>
+    </div>
+    <div class="card-counts"><span style="background:#bfdbfe;color:#1d4ed8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">ZI×13</span></div>
+    <div class="day-row"><span class="daylabel">vr 5 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="4e uur"><strong>ZI</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="5e uur"><strong>ZI</strong> <span class="cl">5eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="6e uur"><strong>ZI</strong> <span class="cl">6eu</span></span></span></div><div class="day-row"><span class="daylabel">do 4 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="1e uur"><strong>ZI</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="2e uur"><strong>ZI</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="3e uur"><strong>ZI</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="4e uur"><strong>ZI</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="5e uur"><strong>ZI</strong> <span class="cl">5eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="6e uur"><strong>ZI</strong> <span class="cl">6eu</span></span></span></div><div class="day-row"><span class="daylabel">di 2 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="4e uur"><strong>ZI</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="5e uur"><strong>ZI</strong> <span class="cl">5eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="6e uur"><strong>ZI</strong> <span class="cl">6eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="15:30"><strong>ZI</strong> <span class="cl">15:30</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Emre Arslan</span>
+      <span class="stotal">12×</span>
+    </div>
+    <div class="card-counts"><span style="background:#bfdbfe;color:#1d4ed8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">ZI×11</span> <span style="background:#e2e8f0;color:#334155;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">BR×1</span></div>
+    <div class="day-row"><span class="daylabel">vr 5 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="2e uur"><strong>ZI</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="3e uur"><strong>ZI</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="5e uur"><strong>ZI</strong> <span class="cl">5eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="14:45"><strong>ZI</strong> <span class="cl">14:45</span></span></span></div><div class="day-row"><span class="daylabel">do 4 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="1e uur"><strong>ZI</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="2e uur"><strong>ZI</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="3e uur"><strong>ZI</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="4e uur"><strong>ZI</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="5e uur"><strong>ZI</strong> <span class="cl">5eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="6e uur"><strong>ZI</strong> <span class="cl">6eu</span></span></span></div><div class="day-row"><span class="daylabel">ma 1 jun</span><span class="chips"><span class="chip" style="background:#e2e8f0;color:#334155" title="6e uur"><strong>BR</strong> <span class="cl">6eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Solomon Messay</span>
+      <span class="stotal">11×</span>
+    </div>
+    <div class="card-counts"><span style="background:#bfdbfe;color:#1d4ed8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">ZI×10</span> <span style="background:#a7f3d0;color:#065f46;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">AO×1</span></div>
+    <div class="day-row"><span class="daylabel">vr 5 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="4e uur"><strong>ZI</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="6e uur"><strong>ZI</strong> <span class="cl">6eu</span></span></span></div><div class="day-row"><span class="daylabel">do 4 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="1e uur"><strong>ZI</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="2e uur"><strong>ZI</strong> <span class="cl">2eu</span></span></span></div><div class="day-row"><span class="daylabel">di 2 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="1e uur"><strong>ZI</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="2e uur"><strong>ZI</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="4e uur"><strong>ZI</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span></span></div><div class="day-row"><span class="daylabel">ma 1 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="1e uur"><strong>ZI</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="2e uur"><strong>ZI</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#a7f3d0;color:#065f46" title="14:45"><strong>AO</strong> <span class="cl">14:45</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Mickey Albers</span>
+      <span class="stotal">9×</span>
+    </div>
+    <div class="card-counts"><span style="background:#fde68a;color:#92400e;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">SP×3</span> <span style="background:#bfdbfe;color:#1d4ed8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">ZI×5</span> <span style="background:#fbcfe8;color:#9d174d;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">L×1</span></div>
+    <div class="day-row"><span class="daylabel">do 4 jun</span><span class="chips"><span class="chip" style="background:#fde68a;color:#92400e" title="1e uur"><strong>SP</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="3e uur"><strong>SP</strong> <span class="cl">3eu</span></span></span></div><div class="day-row"><span class="daylabel">di 2 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="1e uur"><strong>ZI</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="2e uur"><strong>ZI</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="5e uur"><strong>ZI</strong> <span class="cl">5eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="6e uur"><strong>ZI</strong> <span class="cl">6eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="15:30"><strong>ZI</strong> <span class="cl">15:30</span></span></span></div><div class="day-row"><span class="daylabel">ma 1 jun</span><span class="chips"><span class="chip" style="background:#fbcfe8;color:#9d174d" title="3e uur"><strong>L</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="6e uur"><strong>SP</strong> <span class="cl">6eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Fenneke van de Kamp</span>
+      <span class="stotal">8×</span>
+    </div>
+    <div class="card-counts"><span style="background:#a7f3d0;color:#065f46;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">AO×8</span></div>
+    <div class="day-row"><span class="daylabel">di 2 jun</span><span class="chips"><span class="chip" style="background:#a7f3d0;color:#065f46" title="1e uur"><strong>AO</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#a7f3d0;color:#065f46" title="2e uur"><strong>AO</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#a7f3d0;color:#065f46" title="3e uur"><strong>AO</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#a7f3d0;color:#065f46" title="4e uur"><strong>AO</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#a7f3d0;color:#065f46" title="5e uur"><strong>AO</strong> <span class="cl">5eu</span></span><span class="chip" style="background:#a7f3d0;color:#065f46" title="6e uur"><strong>AO</strong> <span class="cl">6eu</span></span><span class="chip" style="background:#a7f3d0;color:#065f46" title="14:45"><strong>AO</strong> <span class="cl">14:45</span></span><span class="chip" style="background:#a7f3d0;color:#065f46" title="15:30"><strong>AO</strong> <span class="cl">15:30</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Ahmed Loubani</span>
+      <span class="stotal">4×</span>
+    </div>
+    <div class="card-counts"><span style="background:#fbcfe8;color:#9d174d;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">L×1</span> <span style="background:#bbf7d0;color:#14532d;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">BV×1</span> <span style="background:#bfdbfe;color:#1d4ed8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">ZI×2</span></div>
+    <div class="day-row"><span class="daylabel">di 2 jun</span><span class="chips"><span class="chip" style="background:#fbcfe8;color:#9d174d" title="3e uur"><strong>L</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#bbf7d0;color:#14532d" title="6e uur"><strong>BV</strong> <span class="cl">6eu</span></span></span></div><div class="day-row"><span class="daylabel">ma 1 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="14:45"><strong>ZI</strong> <span class="cl">14:45</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Vigo Hoebee</span>
+      <span class="stotal">4×</span>
+    </div>
+    <div class="card-counts"><span style="background:#fbcfe8;color:#9d174d;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">L×2</span> <span style="background:#fecdd3;color:#881337;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">SA×2</span></div>
+    <div class="day-row"><span class="daylabel">do 4 jun</span><span class="chips"><span class="chip" style="background:#fbcfe8;color:#9d174d" title="1e uur"><strong>L</strong> <span class="cl">1eu</span></span></span></div><div class="day-row"><span class="daylabel">di 2 jun</span><span class="chips"><span class="chip" style="background:#fbcfe8;color:#9d174d" title="1e uur"><strong>L</strong> <span class="cl">1eu</span></span></span></div><div class="day-row"><span class="daylabel">ma 1 jun</span><span class="chips"><span class="chip" style="background:#fecdd3;color:#881337" title="3e uur"><strong>SA</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#fecdd3;color:#881337" title="4e uur"><strong>SA</strong> <span class="cl">4eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Daan Dijkman</span>
+      <span class="stotal">2×</span>
+    </div>
+    <div class="card-counts"><span style="background:#f3e8ff;color:#581c87;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">BO×2</span></div>
+    <div class="day-row"><span class="daylabel">vr 5 jun</span><span class="chips"><span class="chip" style="background:#f3e8ff;color:#581c87" title="7e uur"><strong>BO</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#f3e8ff;color:#581c87" title="14:45"><strong>BO</strong> <span class="cl">14:45</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Naphtali Buenk</span>
+      <span class="stotal">1×</span>
+    </div>
+    <div class="card-counts"><span style="background:#fbcfe8;color:#9d174d;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">L×1</span></div>
+    <div class="day-row"><span class="daylabel">do 4 jun</span><span class="chips"><span class="chip" style="background:#fbcfe8;color:#9d174d" title="1e uur"><strong>L</strong> <span class="cl">1eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Thymen Lefeber</span>
+      <span class="stotal">1×</span>
+    </div>
+    <div class="card-counts"><span style="background:#bae6fd;color:#075985;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">SI×1</span></div>
+    <div class="day-row"><span class="daylabel">di 2 jun</span><span class="chips"><span class="chip" style="background:#bae6fd;color:#075985" title="3e uur"><strong>SI</strong> <span class="cl">3eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Alexander Tak</span>
+      <span class="stotal">1×</span>
+    </div>
+    <div class="card-counts"><span style="background:#fbcfe8;color:#9d174d;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">L×1</span></div>
+    <div class="day-row"><span class="daylabel">di 2 jun</span><span class="chips"><span class="chip" style="background:#fbcfe8;color:#9d174d" title="1e uur"><strong>L</strong> <span class="cl">1eu</span></span></span></div>
+  </div></div>
+  </div><div class="tc" id="t2026-06-08">
+    <div class="ws">15 leerling(en) · 83 registraties</div>
+    <div class="grid"><div class="card">
+    <div class="card-hd">
+      <span class="sname">Stijn Barkema</span>
+      <span class="stotal">19×</span>
+    </div>
+    <div class="card-counts"><span style="background:#fde68a;color:#92400e;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">SP×8</span> <span style="background:#e9d5ff;color:#6b21a8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">TA×6</span> <span style="background:#fed7aa;color:#9a3412;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">SC×5</span></div>
+    <div class="day-row"><span class="daylabel">vr 12 jun</span><span class="chips"><span class="chip" style="background:#fde68a;color:#92400e" title="2e uur"><strong>SP</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="3e uur"><strong>SP</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="5e uur"><strong>SP</strong> <span class="cl">5eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="6e uur"><strong>SP</strong> <span class="cl">6eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="7e uur"><strong>SP</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="14:45"><strong>TA</strong> <span class="cl">14:45</span></span></span></div><div class="day-row"><span class="daylabel">do 11 jun</span><span class="chips"><span class="chip" style="background:#fde68a;color:#92400e" title="4e uur"><strong>SP</strong> <span class="cl">4eu</span></span></span></div><div class="day-row"><span class="daylabel">wo 10 jun</span><span class="chips"><span class="chip" style="background:#fed7aa;color:#9a3412" title="3e uur"><strong>SC</strong> <span class="cl">3eu</span></span></span></div><div class="day-row"><span class="daylabel">di 9 jun</span><span class="chips"><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="1e uur"><strong>TA</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="2e uur"><strong>TA</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="3e uur"><strong>TA</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="4e uur"><strong>TA</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="6e uur"><strong>SP</strong> <span class="cl">6eu</span></span><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="7e uur"><strong>TA</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="15:30"><strong>SP</strong> <span class="cl">15:30</span></span></span></div><div class="day-row"><span class="daylabel">ma 8 jun</span><span class="chips"><span class="chip" style="background:#fed7aa;color:#9a3412" title="1e uur"><strong>SC</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#fed7aa;color:#9a3412" title="2e uur"><strong>SC</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#fed7aa;color:#9a3412" title="5e uur"><strong>SC</strong> <span class="cl">5eu</span></span><span class="chip" style="background:#fed7aa;color:#9a3412" title="6e uur"><strong>SC</strong> <span class="cl">6eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Emre Arslan</span>
+      <span class="stotal">15×</span>
+    </div>
+    <div class="card-counts"><span style="background:#fde68a;color:#92400e;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">SP×1</span> <span style="background:#bfdbfe;color:#1d4ed8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">ZI×14</span></div>
+    <div class="day-row"><span class="daylabel">vr 12 jun</span><span class="chips"><span class="chip" style="background:#fde68a;color:#92400e" title="5e uur"><strong>SP</strong> <span class="cl">5eu</span></span></span></div><div class="day-row"><span class="daylabel">do 11 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="1e uur"><strong>ZI</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="2e uur"><strong>ZI</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="3e uur"><strong>ZI</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="4e uur"><strong>ZI</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="6e uur"><strong>ZI</strong> <span class="cl">6eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span></span></div><div class="day-row"><span class="daylabel">di 9 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="1e uur"><strong>ZI</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="2e uur"><strong>ZI</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="3e uur"><strong>ZI</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="4e uur"><strong>ZI</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="5e uur"><strong>ZI</strong> <span class="cl">5eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="6e uur"><strong>ZI</strong> <span class="cl">6eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="15:30"><strong>ZI</strong> <span class="cl">15:30</span></span></span></div><div class="day-row"><span class="daylabel">ma 8 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="3e uur"><strong>ZI</strong> <span class="cl">3eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Zoë-Li de Bos</span>
+      <span class="stotal">9×</span>
+    </div>
+    <div class="card-counts"><span style="background:#a7f3d0;color:#065f46;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">AO×2</span> <span style="background:#f3e8ff;color:#581c87;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">BO×2</span> <span style="background:#bfdbfe;color:#1d4ed8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">ZI×5</span></div>
+    <div class="day-row"><span class="daylabel">wo 10 jun</span><span class="chips"><span class="chip" style="background:#a7f3d0;color:#065f46" title="1e uur"><strong>AO</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#a7f3d0;color:#065f46" title="3e uur"><strong>AO</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#f3e8ff;color:#581c87" title="6e uur"><strong>BO</strong> <span class="cl">6eu</span></span><span class="chip" style="background:#f3e8ff;color:#581c87" title="7e uur"><strong>BO</strong> <span class="cl">7eu</span></span></span></div><div class="day-row"><span class="daylabel">ma 8 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="1e uur"><strong>ZI</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="2e uur"><strong>ZI</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="3e uur"><strong>ZI</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="4e uur"><strong>ZI</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="5e uur"><strong>ZI</strong> <span class="cl">5eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Solomon Messay</span>
+      <span class="stotal">8×</span>
+    </div>
+    <div class="card-counts"><span style="background:#f3e8ff;color:#581c87;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">BO×2</span> <span style="background:#bfdbfe;color:#1d4ed8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">ZI×3</span> <span style="background:#a7f3d0;color:#065f46;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">AO×3</span></div>
+    <div class="day-row"><span class="daylabel">do 11 jun</span><span class="chips"><span class="chip" style="background:#f3e8ff;color:#581c87" title="1e uur"><strong>BO</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#f3e8ff;color:#581c87" title="2e uur"><strong>BO</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span></span></div><div class="day-row"><span class="daylabel">di 9 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="3e uur"><strong>ZI</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span></span></div><div class="day-row"><span class="daylabel">ma 8 jun</span><span class="chips"><span class="chip" style="background:#a7f3d0;color:#065f46" title="1e uur"><strong>AO</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#a7f3d0;color:#065f46" title="2e uur"><strong>AO</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#a7f3d0;color:#065f46" title="3e uur"><strong>AO</strong> <span class="cl">3eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Ahmed Loubani</span>
+      <span class="stotal">6×</span>
+    </div>
+    <div class="card-counts"><span style="background:#bae6fd;color:#075985;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">SI×2</span> <span style="background:#fbcfe8;color:#9d174d;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">L×1</span> <span style="background:#a7f3d0;color:#065f46;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">AO×3</span></div>
+    <div class="day-row"><span class="daylabel">vr 12 jun</span><span class="chips"><span class="chip" style="background:#bae6fd;color:#075985" title="2e uur"><strong>SI</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#bae6fd;color:#075985" title="3e uur"><strong>SI</strong> <span class="cl">3eu</span></span></span></div><div class="day-row"><span class="daylabel">wo 10 jun</span><span class="chips"><span class="chip" style="background:#fbcfe8;color:#9d174d" title="1e uur"><strong>L</strong> <span class="cl">1eu</span></span></span></div><div class="day-row"><span class="daylabel">ma 8 jun</span><span class="chips"><span class="chip" style="background:#a7f3d0;color:#065f46" title="3e uur"><strong>AO</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#a7f3d0;color:#065f46" title="4e uur"><strong>AO</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#a7f3d0;color:#065f46" title="5e uur"><strong>AO</strong> <span class="cl">5eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Mickey Albers</span>
+      <span class="stotal">6×</span>
+    </div>
+    <div class="card-counts"><span style="background:#fbcfe8;color:#9d174d;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">L×1</span> <span style="background:#fde68a;color:#92400e;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">SP×5</span></div>
+    <div class="day-row"><span class="daylabel">do 11 jun</span><span class="chips"><span class="chip" style="background:#fbcfe8;color:#9d174d" title="1e uur"><strong>L</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="3e uur"><strong>SP</strong> <span class="cl">3eu</span></span></span></div><div class="day-row"><span class="daylabel">wo 10 jun</span><span class="chips"><span class="chip" style="background:#fde68a;color:#92400e" title="6e uur"><strong>SP</strong> <span class="cl">6eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="7e uur"><strong>SP</strong> <span class="cl">7eu</span></span></span></div><div class="day-row"><span class="daylabel">di 9 jun</span><span class="chips"><span class="chip" style="background:#fde68a;color:#92400e" title="3e uur"><strong>SP</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="5e uur"><strong>SP</strong> <span class="cl">5eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Daan Dijkman</span>
+      <span class="stotal">5×</span>
+    </div>
+    <div class="card-counts"><span style="background:#bfdbfe;color:#1d4ed8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">ZI×4</span> <span style="background:#f3e8ff;color:#581c87;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">BO×1</span></div>
+    <div class="day-row"><span class="daylabel">vr 12 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="4e uur"><strong>ZI</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="5e uur"><strong>ZI</strong> <span class="cl">5eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="14:45"><strong>ZI</strong> <span class="cl">14:45</span></span></span></div><div class="day-row"><span class="daylabel">di 9 jun</span><span class="chips"><span class="chip" style="background:#f3e8ff;color:#581c87" title="15:30"><strong>BO</strong> <span class="cl">15:30</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Markus ter Beek</span>
+      <span class="stotal">3×</span>
+    </div>
+    <div class="card-counts"><span style="background:#fbcfe8;color:#9d174d;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">L×1</span> <span style="background:#bae6fd;color:#075985;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">SI×1</span> <span style="background:#bbf7d0;color:#14532d;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">BV×1</span></div>
+    <div class="day-row"><span class="daylabel">vr 12 jun</span><span class="chips"><span class="chip" style="background:#fbcfe8;color:#9d174d" title="14:45"><strong>L</strong> <span class="cl">14:45</span></span></span></div><div class="day-row"><span class="daylabel">do 11 jun</span><span class="chips"><span class="chip" style="background:#bae6fd;color:#075985" title="4e uur"><strong>SI</strong> <span class="cl">4eu</span></span></span></div><div class="day-row"><span class="daylabel">ma 8 jun</span><span class="chips"><span class="chip" style="background:#bbf7d0;color:#14532d" title="1e uur"><strong>BV</strong> <span class="cl">1eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Thymen Lefeber</span>
+      <span class="stotal">3×</span>
+    </div>
+    <div class="card-counts"><span style="background:#fed7aa;color:#9a3412;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">SC×1</span> <span style="background:#bae6fd;color:#075985;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">SI×2</span></div>
+    <div class="day-row"><span class="daylabel">vr 12 jun</span><span class="chips"><span class="chip" style="background:#fed7aa;color:#9a3412" title="2e uur"><strong>SC</strong> <span class="cl">2eu</span></span></span></div><div class="day-row"><span class="daylabel">do 11 jun</span><span class="chips"><span class="chip" style="background:#bae6fd;color:#075985" title="1e uur"><strong>SI</strong> <span class="cl">1eu</span></span></span></div><div class="day-row"><span class="daylabel">di 9 jun</span><span class="chips"><span class="chip" style="background:#bae6fd;color:#075985" title="15:30"><strong>SI</strong> <span class="cl">15:30</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Julian Pas</span>
+      <span class="stotal">3×</span>
+    </div>
+    <div class="card-counts"><span style="background:#fbcfe8;color:#9d174d;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">L×2</span> <span style="background:#a7f3d0;color:#065f46;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">AO×1</span></div>
+    <div class="day-row"><span class="daylabel">vr 12 jun</span><span class="chips"><span class="chip" style="background:#fbcfe8;color:#9d174d" title="14:45"><strong>L</strong> <span class="cl">14:45</span></span></span></div><div class="day-row"><span class="daylabel">do 11 jun</span><span class="chips"><span class="chip" style="background:#fbcfe8;color:#9d174d" title="4e uur"><strong>L</strong> <span class="cl">4eu</span></span></span></div><div class="day-row"><span class="daylabel">di 9 jun</span><span class="chips"><span class="chip" style="background:#a7f3d0;color:#065f46" title="15:30"><strong>AO</strong> <span class="cl">15:30</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Floris Gieben</span>
+      <span class="stotal">2×</span>
+    </div>
+    <div class="card-counts"><span style="background:#bae6fd;color:#075985;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">SI×1</span> <span style="background:#bbf7d0;color:#14532d;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">BV×1</span></div>
+    <div class="day-row"><span class="daylabel">vr 12 jun</span><span class="chips"><span class="chip" style="background:#bae6fd;color:#075985" title="6e uur"><strong>SI</strong> <span class="cl">6eu</span></span></span></div><div class="day-row"><span class="daylabel">ma 8 jun</span><span class="chips"><span class="chip" style="background:#bbf7d0;color:#14532d" title="1e uur"><strong>BV</strong> <span class="cl">1eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Naphtali Buenk</span>
+      <span class="stotal">1×</span>
+    </div>
+    <div class="card-counts"><span style="background:#f3e8ff;color:#581c87;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">BO×1</span></div>
+    <div class="day-row"><span class="daylabel">do 11 jun</span><span class="chips"><span class="chip" style="background:#f3e8ff;color:#581c87" title="7e uur"><strong>BO</strong> <span class="cl">7eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">David van den Eijnden</span>
+      <span class="stotal">1×</span>
+    </div>
+    <div class="card-counts"><span style="background:#fbcfe8;color:#9d174d;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">L×1</span></div>
+    <div class="day-row"><span class="daylabel">vr 12 jun</span><span class="chips"><span class="chip" style="background:#fbcfe8;color:#9d174d" title="14:45"><strong>L</strong> <span class="cl">14:45</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Fenneke van de Kamp</span>
+      <span class="stotal">1×</span>
+    </div>
+    <div class="card-counts"><span style="background:#bae6fd;color:#075985;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">SI×1</span></div>
+    <div class="day-row"><span class="daylabel">di 9 jun</span><span class="chips"><span class="chip" style="background:#bae6fd;color:#075985" title="14:45"><strong>SI</strong> <span class="cl">14:45</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Alexander Tak</span>
+      <span class="stotal">1×</span>
+    </div>
+    <div class="card-counts"><span style="background:#bae6fd;color:#075985;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">SI×1</span></div>
+    <div class="day-row"><span class="daylabel">do 11 jun</span><span class="chips"><span class="chip" style="background:#bae6fd;color:#075985" title="1e uur"><strong>SI</strong> <span class="cl">1eu</span></span></span></div>
+  </div></div>
+  </div><div class="tc" id="t2026-06-15">
+    <div class="ws">1 leerling(en) · 4 registraties</div>
+    <div class="grid"><div class="card">
+    <div class="card-hd">
+      <span class="sname">Solomon Messay</span>
+      <span class="stotal">4×</span>
+    </div>
+    <div class="card-counts"><span style="background:#bfdbfe;color:#1d4ed8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">ZI×4</span></div>
+    <div class="day-row"><span class="daylabel">vr 19 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="09:00"><strong>ZI</strong> <span class="cl">09:00</span></span></span></div><div class="day-row"><span class="daylabel">do 18 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="08:45"><strong>ZI</strong> <span class="cl">08:45</span></span></span></div><div class="day-row"><span class="daylabel">wo 17 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="10:30"><strong>ZI</strong> <span class="cl">10:30</span></span></span></div><div class="day-row"><span class="daylabel">di 16 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="09:45"><strong>ZI</strong> <span class="cl">09:45</span></span></span></div>
+  </div></div>
+  </div><div class="tc active" id="t2026-06-22">
+    <div class="ws">10 leerling(en) · 54 registraties</div>
+    <div class="grid"><div class="card">
+    <div class="card-hd">
+      <span class="sname">Dafne Krijnen</span>
+      <span class="stotal">11×</span>
+    </div>
+    <div class="card-counts"><span style="background:#bfdbfe;color:#1d4ed8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">ZI×11</span></div>
+    <div class="day-row"><span class="daylabel">di 23 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="fa - Blf - h4fa2 · 7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="fa - Blf - h4fa2 · 7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="fa - Blf - h4fa2 · 7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="fa - Blf - h4fa2 · 7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="fa - Blf - h4fa2 · 7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="fa - Blf - h4fa2 · 7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="fa - Blf - h4fa2 · 7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span></span></div><div class="day-row"><span class="daylabel">ma 22 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="1e uur"><strong>ZI</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="2e uur"><strong>ZI</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="6e uur"><strong>ZI</strong> <span class="cl">6eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="14:45"><strong>ZI</strong> <span class="cl">14:45</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Zoë-Li de Bos</span>
+      <span class="stotal">10×</span>
+    </div>
+    <div class="card-counts"><span style="background:#fde68a;color:#92400e;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">SP×2</span> <span style="background:#bfdbfe;color:#1d4ed8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">ZI×8</span></div>
+    <div class="day-row"><span class="daylabel">di 23 jun</span><span class="chips"><span class="chip" style="background:#fde68a;color:#92400e" title="na - Ter - h4na2 · 5e uur"><strong>SP</strong> <span class="cl">5eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="na - Ter - h4na2 · 5e uur"><strong>SP</strong> <span class="cl">5eu</span></span></span></div><div class="day-row"><span class="daylabel">ma 22 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="1e uur"><strong>ZI</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="2e uur"><strong>ZI</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="3e uur"><strong>ZI</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="4e uur"><strong>ZI</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="5e uur"><strong>ZI</strong> <span class="cl">5eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="6e uur"><strong>ZI</strong> <span class="cl">6eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="14:45"><strong>ZI</strong> <span class="cl">14:45</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="15:30"><strong>ZI</strong> <span class="cl">15:30</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Solomon Messay</span>
+      <span class="stotal">8×</span>
+    </div>
+    <div class="card-counts"><span style="background:#e9d5ff;color:#6b21a8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">TA×8</span></div>
+    <div class="day-row"><span class="daylabel">di 23 jun</span><span class="chips"><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="fa - Blf - h4fa2 · 7e uur"><strong>TA</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="fa - Blf - h4fa2 · 7e uur"><strong>TA</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="fa - Blf - h4fa2 · 7e uur"><strong>TA</strong> <span class="cl">7eu</span></span></span></div><div class="day-row"><span class="daylabel">ma 22 jun</span><span class="chips"><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="1e uur"><strong>TA</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="2e uur"><strong>TA</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="3e uur"><strong>TA</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="4e uur"><strong>TA</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="14:45"><strong>TA</strong> <span class="cl">14:45</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Stijn Barkema</span>
+      <span class="stotal">7×</span>
+    </div>
+    <div class="card-counts"><span style="background:#e9d5ff;color:#6b21a8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">TA×3</span> <span style="background:#fde68a;color:#92400e;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">SP×3</span> <span style="background:#fecaca;color:#991b1b;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">A×1</span></div>
+    <div class="day-row"><span class="daylabel">di 23 jun</span><span class="chips"><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="en - Qlm - H4C · 3e uur"><strong>TA</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="en - Qlm - H4C · 4e uur"><strong>TA</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="na - Ter - h4na2 · 5e uur"><strong>SP</strong> <span class="cl">5eu</span></span><span class="chip" style="background:#fecaca;color:#991b1b" title="na - Ter - h4na2 · 5e uur"><strong>A</strong> <span class="cl">5eu</span></span></span></div><div class="day-row"><span class="daylabel">ma 22 jun</span><span class="chips"><span class="chip" style="background:#fde68a;color:#92400e" title="2e uur"><strong>SP</strong> <span class="cl">2eu</span></span><span class="chip" style="background:#e9d5ff;color:#6b21a8" title="5e uur"><strong>TA</strong> <span class="cl">5eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="6e uur"><strong>SP</strong> <span class="cl">6eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Julian Pas</span>
+      <span class="stotal">7×</span>
+    </div>
+    <div class="card-counts"><span style="background:#bfdbfe;color:#1d4ed8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">ZI×7</span></div>
+    <div class="day-row"><span class="daylabel">di 23 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="fa - Blf - h4fa2 · 7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="fa - Blf - h4fa2 · 7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="fa - Blf - h4fa2 · 7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="fa - Blf - h4fa2 · 7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="fa - Blf - h4fa2 · 7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="fa - Blf - h4fa2 · 7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span></span></div><div class="day-row"><span class="daylabel">ma 22 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="6e uur"><strong>ZI</strong> <span class="cl">6eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Ahmed Loubani</span>
+      <span class="stotal">4×</span>
+    </div>
+    <div class="card-counts"><span style="background:#bfdbfe;color:#1d4ed8;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">ZI×4</span></div>
+    <div class="day-row"><span class="daylabel">di 23 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="ckv - Nws - H4C · 1e uur"><strong>ZI</strong> <span class="cl">1eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="ckv - Nws - H4C · 2e uur"><strong>ZI</strong> <span class="cl">2eu</span></span></span></div><div class="day-row"><span class="daylabel">ma 22 jun</span><span class="chips"><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="7e uur"><strong>ZI</strong> <span class="cl">7eu</span></span><span class="chip" style="background:#bfdbfe;color:#1d4ed8" title="14:45"><strong>ZI</strong> <span class="cl">14:45</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Daan Dijkman</span>
+      <span class="stotal">3×</span>
+    </div>
+    <div class="card-counts"><span style="background:#f3e8ff;color:#581c87;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">BO×3</span></div>
+    <div class="day-row"><span class="daylabel">ma 22 jun</span><span class="chips"><span class="chip" style="background:#f3e8ff;color:#581c87" title="3e uur"><strong>BO</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#f3e8ff;color:#581c87" title="4e uur"><strong>BO</strong> <span class="cl">4eu</span></span><span class="chip" style="background:#f3e8ff;color:#581c87" title="6e uur"><strong>BO</strong> <span class="cl">6eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Thymen Lefeber</span>
+      <span class="stotal">2×</span>
+    </div>
+    <div class="card-counts"><span style="background:#fde68a;color:#92400e;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">SP×2</span></div>
+    <div class="day-row"><span class="daylabel">ma 22 jun</span><span class="chips"><span class="chip" style="background:#fde68a;color:#92400e" title="3e uur"><strong>SP</strong> <span class="cl">3eu</span></span><span class="chip" style="background:#fde68a;color:#92400e" title="4e uur"><strong>SP</strong> <span class="cl">4eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Mickey Albers</span>
+      <span class="stotal">1×</span>
+    </div>
+    <div class="card-counts"><span style="background:#fecaca;color:#991b1b;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">A×1</span></div>
+    <div class="day-row"><span class="daylabel">di 23 jun</span><span class="chips"><span class="chip" style="background:#fecaca;color:#991b1b" title="na - Ter - h4na2 · 5e uur"><strong>A</strong> <span class="cl">5eu</span></span></span></div>
+  </div><div class="card">
+    <div class="card-hd">
+      <span class="sname">Fenneke van de Kamp</span>
+      <span class="stotal">1×</span>
+    </div>
+    <div class="card-counts"><span style="background:#a7f3d0;color:#065f46;padding:1px 5px;border-radius:8px;font-size:.68rem;font-weight:700">AO×1</span></div>
+    <div class="day-row"><span class="daylabel">di 23 jun</span><span class="chips"><span class="chip" style="background:#a7f3d0;color:#065f46" title="fa - Blf - h4fa2 · 7e uur"><strong>AO</strong> <span class="cl">7eu</span></span></span></div>
+  </div></div>
+  </div>
+  <div class="leg"><span class="leg-label">Codes:</span><span class="li" style="background:#bfdbfe;color:#1d4ed8">ZI</span><span class="li" style="background:#fecaca;color:#991b1b">A</span><span class="li" style="background:#fde68a;color:#92400e">SP</span><span class="li" style="background:#e9d5ff;color:#6b21a8">TA</span><span class="li" style="background:#a7f3d0;color:#065f46">AO</span><span class="li" style="background:#bae6fd;color:#075985">SI</span><span class="li" style="background:#fbcfe8;color:#9d174d">L</span><span class="li" style="background:#fed7aa;color:#9a3412">SC</span><span class="li" style="background:#bbf7d0;color:#14532d">BV</span><span class="li" style="background:#f3e8ff;color:#581c87">BO</span><span class="li" style="background:#e2e8f0;color:#334155">BR</span><span class="li" style="background:#fecdd3;color:#881337">SA</span></div>
+</div>
+<script>
+function sw(wk){
+  document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
+  document.querySelectorAll('.tc').forEach(c=>c.classList.remove('active'));
+  document.getElementById('b'+wk).classList.add('active');
+  document.getElementById('t'+wk).classList.add('active');
+}
+</script>
+</body>
+</html>
